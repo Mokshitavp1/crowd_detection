@@ -1,0 +1,16 @@
+# Crowd Monitoring System - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies (no virtual environment required)
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# Evaluation / dataset tooling
+scipy>=1.7.0
+
+# ML detector backend (YOLOv8). Installs PyTorch as a dependency.
+ultralytics>=8.0.0
+
+# Optional YOLOv5 backend (torch.hub) dependencies
+gitpython>=3.1.30
+urllib3>=2.6.0
